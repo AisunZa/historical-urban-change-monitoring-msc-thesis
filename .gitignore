@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.tif
+*.tiff
+*.keras
+*.pth
+*.pt
+*.shp
+*.dbf
+*.shx
+*.gpkg
+*.gdb/
+.env

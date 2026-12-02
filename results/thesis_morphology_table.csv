@@ -1,0 +1,4 @@
+year,entropy,patch_density_as_reported,fractal_dim,enn_mean_as_reported,population,income_1989,source
+1961,0.019062,707.0707,1.031842,181.63764,5045,7141,thesis Table 4-2 p. 115
+1978,0.097407,494.11561,1.052839,101.827913,14084,13744,thesis Table 4-2 p. 115
+1990,0.079811,518.757853,1.047904,102.170804,19082,21301,thesis Table 4-2 p. 115
