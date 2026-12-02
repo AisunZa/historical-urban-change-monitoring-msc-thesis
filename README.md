@@ -1,8 +1,12 @@
 # 2D and 3D Urban Change Monitoring Using Historical Aerial Imagery and Deep Learning
 
-**MSc thesis research portfolio | University of Tehran | Photogrammetry Engineering | 2026**
+**MSc Thesis Research Portfolio | University of Tehran | Photogrammetry Engineering | 2026**
 
-**PRIVATE REVIEW DRAFT — not cleared for public release.** English overview of the submitted Persian thesis, not a new paper or a reproducible software release. Author: Aisun Zarghami. Supervisors: Reza Shah-Hosseini and Hossein Arefi (English spellings to confirm).
+This repository presents an illustrated English overview of my original master's thesis, including its scientific methodology, quantitative results, selected visualizations and representative Python implementations.
+
+The research integrates historical aerial photogrammetry, deep learning, GIS, three-dimensional urban reconstruction and spatial statistical analysis to investigate urban development between 1961 and 1990.
+
+The repository is intended for academic evaluation and research communication rather than as a fully reproducible software package.
 
 ## Research overview
 
