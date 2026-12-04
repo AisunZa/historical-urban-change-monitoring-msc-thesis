@@ -83,4 +83,4 @@ A separate subsequent project extends the research direction toward cross-tempor
 
 ## Data availability and rights
 
-Raw historical aerial imagery, GIS datasets, model weights, the complete thesis PDF and personal/administrative pages are not included. The thesis originality declaration (PDF p. 4) assigns rights to the College of Engineering, University of Tehran. Confirm authority to distribute figures, summaries and code, third-party data permissions, attribution and authorship before any public release. No license is granted by this private draft.
+Raw historical aerial imagery, GIS datasets, model weights, the complete thesis PDF and personal/administrative pages are not included. The thesis originality declaration (PDF p. 4) assigns rights to the College of Engineering, University of Tehran. No license is granted by this draft.
